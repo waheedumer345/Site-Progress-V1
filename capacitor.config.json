@@ -1,0 +1,7 @@
+{
+  "appId": "com.siteprogress.camera",
+  "appName": "Site Progress",
+  "webDir": "www",
+  "android": { "backgroundColor": "#FFFFFF" },
+  "plugins": { "SystemBars": { "style": "DEFAULT" } }
+}
